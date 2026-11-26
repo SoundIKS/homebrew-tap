@@ -9,7 +9,7 @@ cask "magiccaffeinate" do
   desc "Menu bar utility that keeps your Mac awake through /usr/bin/caffeinate"
   homepage "https://github.com/SoundIKS/MagicCaffeinate"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "MagicCaffeinate.app"
 
